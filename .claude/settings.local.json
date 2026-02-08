@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\".specify/scripts/bash/create-phr.sh\" --title \"Initial constitution ratification\" --stage constitution --json)",
+      "Bash(git fetch --all --prune)",
+      "Bash(if:*)",
+      "Bash(then ls -d specs/[0-9]*-python-console-todo)",
+      "Bash(fi:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(then ls -la \"specs/001-python-console-todo/checklists/\")",
+      "Bash(else echo \"No checklists directory found\")",
+      "Bash(then echo \"exists\")",
+      "Bash(else echo \"missing\")",
+      "Bash(uv:*)"
+    ]
+  }
+}
